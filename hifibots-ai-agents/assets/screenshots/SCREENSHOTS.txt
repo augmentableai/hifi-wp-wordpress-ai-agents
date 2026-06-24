@@ -1,0 +1,28 @@
+WordPress.org plugin screenshots — working copies
+=================================================
+
+After your plugin is approved on WordPress.org, upload PNG/JPG files to the
+plugin SVN assets/ folder (NOT wp.hifibots.com):
+
+  svn-repo/assets/screenshot-1.png
+  svn-repo/assets/screenshot-2.png
+  ...
+
+They must match the == Screenshots == section in readme.txt:
+
+  1. Connection settings (API key, Site ID, Connected status)
+  2. Riverstep inline editor on a published post
+  3. Onsite chatbot bubble on a public page
+  4. Chatbot & AI Agent settings tab
+  5. Custom post type plugin preference
+
+Recommended size: ~1200px wide, PNG or JPG.
+
+Optional banner/icon (also in SVN assets/):
+  banner-772x250.png
+  banner-1544x500.png
+  icon-128x128.png
+  icon-256x256.png
+
+Place your source captures in this folder while preparing the release, then
+rename to screenshot-1.png … screenshot-5.png before SVN upload.
