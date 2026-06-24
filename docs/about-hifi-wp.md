@@ -3,7 +3,8 @@
 **[HiFi-WP](https://wp.hifibots.com)** is an AI agent platform for WordPress — publish content, run onsite chatbots, edit on the live page, and automate schema setup from a cloud workspace.
 
 → **Home:** [wp.hifibots.com](https://wp.hifibots.com)  
-→ **WordPress plugin:** [wp.hifibots.com/downloads](https://wp.hifibots.com/downloads)  
+→ **WordPress AI agents plugin:** [wp.hifibots.com/downloads](https://wp.hifibots.com/downloads)  
+→ **GitHub:** [github.com/augmentableai/hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)  
 → **Privacy:** [wp.hifibots.com/privacy](https://wp.hifibots.com/privacy)  
 → **Terms:** [wp.hifibots.com/terms](https://wp.hifibots.com/terms)
 
@@ -28,7 +29,7 @@ Most AI tools stop at **draft generation in a dashboard**. HiFi-WP connects agen
 | Layer | What it does |
 | --- | --- |
 | **Agent workspace** | Orchestrate publishing, research, SEO, batch pipelines at [wp.hifibots.com](https://wp.hifibots.com) |
-| **WordPress plugin** | Bridge wp-admin and public site to cloud agents — chat, RAG, Riverstep, custom REST routes |
+| **WordPress AI agents plugin** | Bridge wp-admin and public site to cloud AI agents — chat, RAG, Riverstep, custom REST routes |
 
 You can connect with app passwords for basic publish-only flows. **Install the plugin for the full product.**
 

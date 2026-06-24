@@ -1,4 +1,4 @@
-# Use cases — HiFi-WP WordPress plugin
+# Use cases — HiFi-WP WordPress AI agents plugin
 
 Scenarios where the plugin is the right integration path.
 

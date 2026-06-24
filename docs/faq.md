@@ -1,4 +1,4 @@
-# FAQ — HiFi-WP WordPress plugin
+# FAQ — HiFi-WP WordPress AI agents plugin
 
 Quick answers about **[HiFi-WP](https://wp.hifibots.com)** and this plugin.
 
@@ -12,7 +12,7 @@ Quick answers about **[HiFi-WP](https://wp.hifibots.com)** and this plugin.
 
 [HiFi-WP](https://wp.hifibots.com) is an AI agent platform for WordPress site owners — publishing, chatbots, inline editing, and batch pipelines from a cloud workspace.
 
-### What does this WordPress plugin do?
+### What does this WordPress AI agents plugin do?
 
 It connects your WordPress site to HiFi-WP: chat widget, instant RAG indexing, Riverstep editor, custom REST routes for CPT/ACF/media/affiliates, and entitlement-aware settings.
 
@@ -96,7 +96,7 @@ Plugin may be inactive or permalinks need flush (**Settings → Permalinks → S
 ### Where do I download the plugin?
 
 - [wp.hifibots.com/downloads](https://wp.hifibots.com/downloads)
-- [GitHub releases](https://github.com/augmentableai/hifi-wp-wordpress-plugin/releases)
+- [GitHub releases](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents/releases)
 
 ### What is the difference between `hifi-wp-publisher` and `hifibots-ai-agents`?
 

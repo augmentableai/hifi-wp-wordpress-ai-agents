@@ -1,6 +1,6 @@
 # Syncing from the monorepo (gold copy)
 
-This repository is the **public mirror** of the WordPress plugin. The **canonical development copy** lives in the wordpressgpt monorepo:
+This repository is the **public mirror** of the **HiFi-WP WordPress AI agents plugin**. The **canonical development copy** lives in the wordpressgpt monorepo:
 
 ```
 backend/Wordpress/hifibots-ai-agents/

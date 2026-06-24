@@ -1,8 +1,8 @@
 # HiFiBots AI Agents WordPress Plugin — Agent & Value Reference
 
 **Audience:** HiFiBots engineers, agent authors, support, and WordPress.org reviewers.  
-**Public repo:** [github.com/augmentableai/hifi-wp-wordpress-plugin](https://github.com/augmentableai/hifi-wp-wordpress-plugin)  
-**Plugin package:** `hifibots-ai-agents/` (slug: `hifibots-ai-agents`)  
+**Public repo:** [github.com/augmentableai/hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)  
+**WordPress AI agents plugin package:** `hifibots-ai-agents/` (slug: `hifibots-ai-agents`)  
 **Account:** `hifi-wp` at [wp.hifibots.com](https://wp.hifibots.com)  
 **Gold copy (monorepo):** `backend/Wordpress/hifibots-ai-agents/` — sync via [SYNC.md](../SYNC.md)
 

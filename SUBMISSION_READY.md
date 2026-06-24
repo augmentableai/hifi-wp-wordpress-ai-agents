@@ -1,7 +1,7 @@
 # Submission readiness — v3.0.2
 
-**Repo:** https://github.com/augmentableai/hifi-wp-wordpress-plugin  
-**Plugin folder:** `hifibots-ai-agents/`  
+**Repo:** https://github.com/augmentableai/hifi-wp-wordpress-ai-agents  
+**WordPress AI agents plugin folder:** `hifibots-ai-agents/`  
 **Plugin slug:** `hifibots-ai-agents`  
 **Distribution slug:** `hifi-wp-publisher` (API / downloads page)  
 **Version:** `3.0.2` (must match `hifibots-ai-agents.php` header and `readme.txt` Stable tag)

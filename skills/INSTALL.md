@@ -1,4 +1,4 @@
-# Install guide — HiFi-WP WordPress plugin
+# Install guide — HiFi-WP WordPress AI agents plugin
 
 ## Prerequisites
 
@@ -14,12 +14,12 @@ Optional:
 
 ---
 
-## WordPress plugin
+## WordPress AI agents plugin
 
 ### 1. Download
 
 - **Recommended:** [wp.hifibots.com/downloads](https://wp.hifibots.com/downloads) → HiFi-WP Publisher / HiFiBots AI Agents
-- **GitHub:** [latest release](https://github.com/augmentableai/hifi-wp-wordpress-plugin/releases/latest)
+- **GitHub:** [latest WordPress AI agents release](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents/releases/latest)
 
 ### 2. Upload & activate
 

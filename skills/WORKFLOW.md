@@ -1,4 +1,4 @@
-# Agent workflows — WordPress plugin
+# Agent workflows — WordPress AI agents plugin
 
 Common paths after the plugin is connected.
 
