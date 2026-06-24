@@ -4,7 +4,8 @@
 
 → **Home:** [wp.hifibots.com](https://wp.hifibots.com)  
 → **WordPress AI agents plugin:** [wp.hifibots.com/downloads](https://wp.hifibots.com/downloads)  
-→ **GitHub:** [github.com/augmentableai/hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)  
+→ **Agent catalog:** [wp.hifibots.com/agents-v6](https://wp.hifibots.com/agents-v6)  
+→ **When plugin is needed:** [when-plugin-is-needed.md](when-plugin-is-needed.md)  
 → **Privacy:** [wp.hifibots.com/privacy](https://wp.hifibots.com/privacy)  
 → **Terms:** [wp.hifibots.com/terms](https://wp.hifibots.com/terms)
 
@@ -31,7 +32,21 @@ Most AI tools stop at **draft generation in a dashboard**. HiFi-WP connects agen
 | **Agent workspace** | Orchestrate publishing, research, SEO, batch pipelines at [wp.hifibots.com](https://wp.hifibots.com) |
 | **WordPress AI agents plugin** | Bridge wp-admin and public site to cloud AI agents — chat, RAG, Riverstep, custom REST routes |
 
-You can connect with app passwords for basic publish-only flows. **Install the plugin for the full product.**
+You can connect with app passwords for basic publish-only flows. **Install the WordPress AI agents connector for the full product** — see [when-plugin-is-needed.md](when-plugin-is-needed.md).
+
+---
+
+## WordPress AI agents by workflow
+
+HiFi-WP organizes **13+ WordPress AI agents** into **5 workflow categories** at [agents-v6](https://wp.hifibots.com/agents-v6):
+
+1. **Content Planning & Structure** — CPT & ACF Creator, Brand Voice, Breaking News, Keyword Planning  
+2. **Content Creation, Curation & AI Assisted Editing** — Quick Poster, Social Lore, Riverstep, Translation, Batch Publisher  
+3. **Content Monetization & Distribution** — CTA, Affiliates & Monetization  
+4. **WordPress RAG / Customer Support Chatbot** — RAG Chatbot Agent  
+5. **Creative & Multimedia AI Agents** — Creator Studio, Video Composer  
+
+The connector plugin is what enables chatbot, Riverstep, instant RAG, schema routes, and on-site monetization for many of these agents.
 
 ---
 

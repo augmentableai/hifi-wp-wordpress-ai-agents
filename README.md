@@ -29,7 +29,7 @@
 
 **This repo** is the public home of the **HiFiBots AI Agents for WordPress** plugin — the bridge between **WordPress** (where content lives) and **HiFi-WP cloud AI agents** (where agentic work runs).
 
-**→ [Install WordPress AI agents plugin](https://wp.hifibots.com/downloads)** · [Agents & value guide](docs/agents-and-value.md)
+**→ [Install WordPress AI agents plugin](https://wp.hifibots.com/downloads)** · [When is the plugin needed?](docs/when-plugin-is-needed.md) · [Agents & value guide](docs/agents-and-value.md)
 
 → [About HiFi-WP](docs/about-hifi-wp.md) · [Use cases](docs/use-cases.md) · [FAQ](docs/faq.md)
 
@@ -49,6 +49,46 @@ App passwords + core REST can push posts. **The WordPress AI agents plugin unloc
 | Reliable ACF indexing | Complete field reads regardless of REST exposure settings |
 
 See [docs/agents-and-value.md](docs/agents-and-value.md) for the full **WordPress AI agents ↔ plugin** matrix.
+
+---
+
+## WordPress AI agents by workflow
+
+Aligned with **[wp.hifibots.com/agents-v6](https://wp.hifibots.com/agents-v6)** — 13+ specialized WordPress AI agents across **5 workflow categories**. This connector plugin is what makes many of them work on your **live site** (chatbot, Riverstep, RAG sync, monetization, schema routes).
+
+### 1. Content Planning & Structure
+Build intelligent WordPress content strategy, structures, and schemas powered by CPTs and ACFs.
+
+- **CPT & ACF Creator Agent** — brainstorm and create CPTs and ACFs for any topic
+- **Brand Voice Agent** — set tone and visual style once; all publishing agents inherit it
+- **Viral Breaking News & Live Coverage Agent** — multi-phase automated coverage campaigns
+- **Keyword Planning & Content Scheduling Agent** — collaborative content calendars
+
+### 2. Content Creation, Curation & AI Assisted Editing
+Advanced content creation and publishing automation — conversation, not forms.
+
+- **Quick Poster Agent** — publish structured, AI-enhanced posts in minutes
+- **Social Media Lore Agent** — Reddit, YouTube, Twitter intelligence → WordPress posts
+- **Inline Editor Agent (Riverstep)** — edit published content on the live page
+- **Multi-Lingual Translation Agent** — 100+ languages, culturally adapted posts
+- **Chrome Extension Batch Publisher** — Research Clips → batch publish pipeline
+
+### 3. Content Monetization & Distribution
+CTAs, affiliate programs, and campaigns your publishing agents read automatically.
+
+- **CTA, Affiliates & Monetization Agent** — affiliate networks, internal CTAs, offer campaigns
+
+### 4. WordPress RAG / Customer Support Chatbot
+Knowledge retrieval and onsite AI support trained on your content.
+
+- **WordPress RAG Chatbot Agent** — embeddable AI assistant with one shortcode
+
+### 5. Creative & Multimedia AI Agents
+Thumbnails, hero images, social cards, and video — styled to your brand.
+
+- **Creator Studio** · **Video Composer**
+
+**→ [Meet all WordPress AI agents](https://wp.hifibots.com/agents-v6)** · [How HiFi-WP works](https://wp.hifibots.com/how-it-works)
 
 ---
 
@@ -167,7 +207,8 @@ Full policy: **[wp.hifibots.com/privacy](https://wp.hifibots.com/privacy)** · T
 | **GitHub — WordPress AI agents plugin** | [github.com/augmentableai/hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents) |
 | **Research Clips extension** | [wp.hifibots.com/downloads/research-clips](https://wp.hifibots.com/downloads/research-clips) |
 | **What is HiFi-WP?** | [docs/about-hifi-wp.md](docs/about-hifi-wp.md) |
-| **WordPress AI agents matrix** | [docs/agents-and-value.md](docs/agents-and-value.md) |
+| **When plugin is needed?** | [docs/when-plugin-is-needed.md](docs/when-plugin-is-needed.md) |
+| **WordPress AI agents matrix (engineering)** | [docs/agents-and-value.md](docs/agents-and-value.md) |
 | **Skills & workflow hub** | [skills/README.md](skills/README.md) |
 | **Support** | [arvind@augmentable.ai](mailto:arvind@augmentable.ai) |
 
