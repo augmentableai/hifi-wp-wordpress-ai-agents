@@ -3,7 +3,7 @@
  * Plugin Name:       HiFiBots AI Agents
  * Plugin URI:        https://wp.hifibots.com/downloads
  * Description:       AI agents for your site - publish content, edit pages in place, and add a chatbot trained on your own content. Requires a HiFiBots account at wp.hifibots.com.
- * Version:           3.0.2
+ * Version:           3.0.4
  * Requires at least: 6.2
  * Tested up to:      7.0
  * Requires PHP:      7.4
@@ -37,7 +37,7 @@ if ( ! defined( 'WPINC' ) ) {
     die;
 }
 
-define( 'HFBOTS_V3_VERSION', '3.0.2' );
+define( 'HFBOTS_V3_VERSION', '3.0.4' );
 define( 'HFBOTS_V3_OPTION_KEY', 'hfbots_v3_options' );
 define( 'HFBOTS_V3_ACCOUNT_ID', 'hifi-wp' );
 // Production defaults. Override in wp-config.php for local/dev testing, e.g.:
@@ -1179,7 +1179,7 @@ function hfbots_v3_admin_tab_summaries() {
         ),
         'chat' => array(
             'title' => __( 'Onsite chatbot and AI agent.', 'hifibots-ai-agents' ),
-            'body'  => __( 'Enable either or both. The chatbot adds a bubble on your pages. The AI agent sends visitors to your hosted app via the [hifibots_chat] shortcode — set a destination path like /ai-assistant when the AI agent is on.', 'hifibots-ai-agents' ),
+            'body'  => __( 'Enable either or both. The chatbot adds a bubble on your pages. The AI agent sends visitors to your hosted app via the [hfbots_chat] shortcode — set a destination path like /ai-assistant when the AI agent is on.', 'hifibots-ai-agents' ),
         ),
     );
 }
@@ -1366,7 +1366,7 @@ function hfbots_v3_render_settings_for_tab( $tab ) {
     echo '<table class="form-table" role="presentation">';
 
     if ( 'connection' === $tab ) {
-        hfbots_v3_render_text_field( 'api_key', __( 'HiFi-WP API Key', 'hifibots-ai-agents' ), __( 'User-level API key from wp.hifibots.com (begins with wphb_). Authenticates backend calls for your HiFi-WP account.', 'hifibots-ai-agents' ), 'password' );
+        hfbots_v3_render_text_field( 'api_key', __( 'HiFi-WP API Key', 'hifibots-ai-agents' ), __( 'User-level API key from wp.hifibots.com (begins with hifi_; legacy wphb_ keys still work). Authenticates backend calls for your HiFi-WP account.', 'hifibots-ai-agents' ), 'password' );
         hfbots_v3_render_text_field( 'site_id', __( 'Site ID', 'hifibots-ai-agents' ), __( 'Required WordPress site identifier from your HiFi-WP dashboard. Used for the chatbot, AI agent, content indexing, and site configuration.', 'hifibots-ai-agents' ) );
         hfbots_v3_render_checkbox_field(
             'click_tracking_enabled',
@@ -1376,7 +1376,7 @@ function hfbots_v3_render_settings_for_tab( $tab ) {
             '',
             __( 'Enable outbound click analytics (sends anonymous click data to HiFi-WP)', 'hifibots-ai-agents' )
         );
-        echo '<tr><th scope="row">' . esc_html__( 'AI Agent Shortcode', 'hifibots-ai-agents' ) . '</th><td><code>[hifibots_chat]</code><p class="description">' . esc_html__( 'Paste into any page to add an AI agent launcher button.', 'hifibots-ai-agents' ) . '</p></td></tr>';
+        echo '<tr><th scope="row">' . esc_html__( 'AI Agent Shortcode', 'hifibots-ai-agents' ) . '</th><td><code>[hfbots_chat]</code><p class="description">' . esc_html__( 'Paste into any page to add an AI agent launcher button.', 'hifibots-ai-agents' ) . '</p></td></tr>';
         echo '<tr><th scope="row">' . esc_html__( 'Health Check URL', 'hifibots-ai-agents' ) . '</th><td><code>' . esc_html( home_url( '/wp-json/hifi-wp/v1/ping' ) ) . '</code><p class="description">' . esc_html__( 'Lets the HiFiBots backend confirm it can reach this site.', 'hifibots-ai-agents' ) . '</p></td></tr>';
     } elseif ( 'publisher' === $tab ) {
         hfbots_v3_render_select_field(
@@ -1397,7 +1397,7 @@ function hfbots_v3_render_settings_for_tab( $tab ) {
         // appears right under its toggle. Page context + instant content sync
         // are always-on built-in behaviour, so they are not exposed as options.
         hfbots_v3_render_checkbox_field( 'floating_enabled', __( 'Enable Onsite Chatbot', 'hifibots-ai-agents' ), __( 'Shows a chatbot bubble on your public pages. Requires your API key and Site ID.', 'hifibots-ai-agents' ), 'floating_widget', '', '' );
-        hfbots_v3_render_checkbox_field( 'offsite_enabled', __( 'Enable Offsite Chatbot / AI Agent', 'hifibots-ai-agents' ), __( 'Adds the [hifibots_chat] shortcode launcher that sends visitors to your hosted AI agent. Can run alongside the onsite chatbot.', 'hifibots-ai-agents' ), '', '', '' );
+        hfbots_v3_render_checkbox_field( 'offsite_enabled', __( 'Enable Offsite Chatbot / AI Agent', 'hifibots-ai-agents' ), __( 'Adds the [hfbots_chat] shortcode launcher that sends visitors to your hosted AI agent. Can run alongside the onsite chatbot.', 'hifibots-ai-agents' ), '', '', '' );
         hfbots_v3_render_text_field( 'chat_url', __( 'AI Agent Destination', 'hifibots-ai-agents' ), __( 'App path or URL where the hosted AI agent opens, e.g. /ai-assistant.', 'hifibots-ai-agents' ), 'text', '', 'hfbots-aiagent-row' );
 
         hfbots_v3_render_select_field(

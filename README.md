@@ -5,7 +5,7 @@
 [![HiFi-WP](https://img.shields.io/badge/HiFi--WP-wp.hifibots.com-2563eb?style=for-the-badge)](https://wp.hifibots.com)
 [![WordPress AI Agents](https://img.shields.io/badge/WordPress-AI%20Agents-21759b?style=for-the-badge)](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)
 [![License: GPLv2](https://img.shields.io/badge/License-GPLv2-green?style=for-the-badge)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.0.2-blue?style=for-the-badge)](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents/releases)
+[![Version](https://img.shields.io/badge/version-3.0.3-blue?style=for-the-badge)](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents/releases)
 
 > **HiFi-WP by [Augmentable.ai](https://augmentable.ai)** — official **WordPress AI agents plugin** for the HiFi-WP platform.  
 > **Publish** with AI agents · **Chat** with visitors using your indexed site · **Edit** on the live page with Riverstep · **Monetize** with cloaked links and CTA forms.
@@ -224,4 +224,4 @@ WordPress AI agents · WordPress AI agents plugin · HiFi-WP · HiFiBots AI Agen
 
 GPLv2 or later — see [LICENSE](LICENSE) and `hifibots-ai-agents/LICENSE.txt`.
 
-**Current version:** `3.0.2` · Plugin slug: `hifibots-ai-agents` · Distribution slug: `hifi-wp-publisher` · **WordPress AI agents plugin repo:** [hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)
+**Current version:** `3.0.3` · Plugin slug: `hifibots-ai-agents` · Distribution slug: `hifi-wp-publisher` · **WordPress AI agents plugin repo:** [hifi-wp-wordpress-ai-agents](https://github.com/augmentableai/hifi-wp-wordpress-ai-agents)

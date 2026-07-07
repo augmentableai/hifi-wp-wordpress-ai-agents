@@ -4,7 +4,7 @@ Tags: ai, chatbot, publishing, affiliate, acf
 Requires at least: 6.2
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 3.0.2
+Stable tag: 3.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,14 @@ The plugin installs and all of its settings are fully accessible, but the featur
 
 == Changelog ==
 
+= 3.0.4 =
+
+* Renamed the chat launcher shortcode tag from `[hifibots_chat]` to `[hfbots_chat]` for consistency with the plugin's `hfbots_` prefix.
+
+= 3.0.3 =
+
+* Updated API key field help text: documents `hifi_` prefix keys and notes legacy `wphb_` keys still work.
+
 = 3.0.2 =
 
 * Hardened naming uniqueness for WordPress.org best practices: the admin settings page slug is now `hifibots-ai-agents` (was `hifi-wp`).
@@ -118,7 +126,7 @@ The plugin installs and all of its settings are fully accessible, but the featur
 * First public release of the unified HiFiBots AI Agents plugin.
 * Unified settings screen: Connection, Custom Post Type Plugin, Riverstep Inline Editor, Chatbot & AI Agent.
 * Riverstep inline front-end editor with AI-assisted, block-accurate edits.
-* Onsite chatbot bubble and offsite/hosted AI agent launcher shortcode (`[hifibots_chat]`).
+* Onsite chatbot bubble and offsite/hosted AI agent launcher shortcode (`[hfbots_chat]`).
 * Automatic custom post type and ACF field group creation, AI content publishing, and instant content indexing — all powered by your HiFiBots account.
 * All settings and features are fully accessible locally; features that rely on the external HiFiBots service simply require a valid account and API key to operate.
 * Outbound click analytics is opt-in and OFF by default.

@@ -72,10 +72,9 @@ add_action( 'wp_footer',          'hfbots_sc2_inject_floating_widget', 100 );
 add_action( 'wp_ajax_hfbots_sc2_get_token',        'hfbots_sc2_ajax_get_token' );
 add_action( 'wp_ajax_nopriv_hfbots_sc2_get_token', 'hfbots_sc2_ajax_get_token' );
 
-// Branded, unique shortcode tag. "hifibots_" is an 8-character, plugin-distinct
-// prefix (not a reserved prefix), so it satisfies the uniqueness requirement.
-// Internal PHP symbols use the shorter "hfbots_" prefix.
-add_shortcode( 'hifibots_chat', 'hfbots_sc2_chat_button_shortcode' );
+// Shortcode tag uses the plugin's registered "hfbots_" prefix for consistency
+// with all other plugin symbols and to avoid naming-collision flags.
+add_shortcode( 'hfbots_chat', 'hfbots_sc2_chat_button_shortcode' );
 
 if ( ! defined( 'HFBOTS_V3_MODE' ) ) {
     register_activation_hook( __FILE__, 'hfbots_sc2_activation' );
@@ -264,7 +263,7 @@ function hfbots_sc2_connection_section_cb() {
 function hfbots_sc2_chat_url_cb() {
     $value = hfbots_sc2_get_option( 'chat_url', '' );
     echo '<input type="text" name="hfbots_sc2_options[chat_url]" value="' . esc_attr( $value ) . '" class="regular-text" placeholder="/ai-assistant or https://wp.hifibots.com/ai-assistant" />';
-    echo '<p class="description">' . esc_html__( 'Where the [hifibots_chat] shortcode sends visitors. Use an app path such as /ai-assistant.', 'hifibots-ai-agents' ) . '</p>';
+    echo '<p class="description">' . esc_html__( 'Where the [hfbots_chat] shortcode sends visitors. Use an app path such as /ai-assistant.', 'hifibots-ai-agents' ) . '</p>';
 }
 
 function hfbots_sc2_api_key_cb() {

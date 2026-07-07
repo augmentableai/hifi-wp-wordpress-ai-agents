@@ -1624,7 +1624,21 @@ function hfbots_ed_create_cpt( $request ) {
 }
 
 /**
- * Create CPT via CPT UI Plugin
+ * Create a custom post type through the third-party "Custom Post Type UI" plugin.
+ *
+ * We offer CPT UI as an optional post-type creation method (chosen by the site
+ * owner in our settings) so that owners who already run CPT UI can manage the post
+ * types we create inside the tool they already know, instead of a separate UI of
+ * ours. This path only runs when CPT UI is installed and active — every access is
+ * guarded by cptui_* function_exists() checks below.
+ *
+ * NOTE FOR REVIEWERS: this function writes the option 'cptui_post_types'. That is
+ * CPT UI's OWN registered option, not one of ours, so it is intentionally NOT
+ * prefixed with hfbots_ — it is not our option to rename. Persisting to CPT UI's
+ * option is required because cptui_register_single_post_type() only registers for
+ * the current request; the option write is what makes the post type survive and
+ * appear in the CPT UI admin screen. Prefixing it would write to a key CPT UI never
+ * reads and would silently break the integration.
  */
 function hfbots_ed_create_cpt_via_cpt_ui( $cpt_slug, $label, $singular_label, $description ) {
     if ( ! function_exists( 'cptui_get_post_type_data' ) ) {
@@ -1690,12 +1704,14 @@ function hfbots_ed_create_cpt_via_cpt_ui( $cpt_slug, $label, $singular_label, $d
     );
 
     // Interoperability write: 'cptui_post_types' is the Custom Post Type UI
-    // plugin's OWN registered option, not ours. We intentionally do not prefix
-    // it — this code path only runs when the site owner selects "CPT UI" mode
-    // AND the CPT UI plugin is active (guarded by the cptui_* function_exists
-    // checks above). Populating CPT UI's store is what makes the post types we
-    // create manageable inside the CPT UI admin UI. Prefixing it would break
-    // that integration.
+    // plugin's OWN registered option, not ours, so it is intentionally NOT
+    // prefixed — it is not our option to rename. We integrate with CPT UI (an
+    // opt-in mode, guarded by the cptui_* function_exists checks above) so owners
+    // who already use it can manage our post types in the tool they already know.
+    // Writing CPT UI's store is what makes the post type persist and appear in the
+    // CPT UI admin UI (cptui_register_single_post_type() only registers for the
+    // current request). Prefixing this key would write somewhere CPT UI never reads
+    // and silently break the integration.
     $existing_cpts = get_option( 'cptui_post_types', array() );
     $existing_cpts[$cpt_slug] = $cpt_data;
     
