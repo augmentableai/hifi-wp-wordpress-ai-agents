@@ -992,15 +992,19 @@ function hfbots_v3_flush_rag_events() {
     }
 
     if ( ! hfbots_v3_rag_events_enabled_cached() ) {
-        delete_option( HFBOTS_V3_EVENT_QUEUE_KEY );
-        delete_option( HFBOTS_V3_EVENT_FLUSH_DUE_KEY );
+        // Park, don't purge: entitlement can flap (billing lapse, cache miss).
+        // Dropping the queue here loses delete/trash events, which leaves
+        // stale content serving in the chatbot index. The queue is capped, so
+        // parking is bounded; it drains on the first successful flush after
+        // entitlement returns.
         hfbots_v3_set_rag_event_status(
             array(
-                'state'       => 'cleared_disabled',
-                'message'     => __( 'Pending chatbot updates were cleared because cached entitlement or plugin settings do not allow sync.', 'hifibots-ai-agents' ),
+                'state'       => 'parked_disabled',
+                'message'     => __( 'Pending chatbot updates are on hold because cached entitlement or plugin settings do not allow sync. They will be retried automatically.', 'hifibots-ai-agents' ),
                 'event_count' => count( $queue ),
             )
         );
+        hfbots_v3_schedule_rag_event_flush( 6 * HOUR_IN_SECONDS );
         return;
     }
 
@@ -1061,18 +1065,37 @@ function hfbots_v3_flush_rag_events() {
         return;
     }
 
-    if ( in_array( $code, array( 401, 402, 403, 404 ), true ) ) {
+    if ( 404 === $code ) {
+        // Endpoint/site unknown to the backend — events are meaningless; clear.
         delete_option( HFBOTS_V3_EVENT_QUEUE_KEY );
         delete_option( HFBOTS_V3_EVENT_FLUSH_DUE_KEY );
         hfbots_v3_set_rag_event_status(
             array(
                 'state'          => 'blocked',
-                'message'        => __( 'The backend rejected the chatbot update batch and the local queue was cleared.', 'hifibots-ai-agents' ),
+                'message'        => __( 'The backend does not recognise this site; the local queue was cleared.', 'hifibots-ai-agents' ),
                 'http_code'      => $code,
                 'event_count'    => count( $queue ),
                 'backend_reason' => $response_data['reason'] ?? '',
             )
         );
+        return;
+    }
+
+    if ( in_array( $code, array( 401, 402, 403 ), true ) ) {
+        // Auth/billing rejection is usually transient (key rotation, past-due
+        // subscription). Park the queue and retry with a long backoff instead
+        // of deleting — a delete event dropped here would leave stale content
+        // serving in the chatbot index until a full rebuild.
+        hfbots_v3_set_rag_event_status(
+            array(
+                'state'          => 'parked_blocked',
+                'message'        => __( 'The backend rejected the chatbot update batch (auth/billing). Updates are on hold and will be retried automatically.', 'hifibots-ai-agents' ),
+                'http_code'      => $code,
+                'event_count'    => count( $queue ),
+                'backend_reason' => $response_data['reason'] ?? '',
+            )
+        );
+        hfbots_v3_schedule_rag_event_flush( 6 * HOUR_IN_SECONDS );
         return;
     }
 
